@@ -1,3 +1,3 @@
 This is another page!
 
-[Go back to home](./Home)
+[Go back to home](Home)
